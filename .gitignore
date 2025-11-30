@@ -1,0 +1,23 @@
+# === Eclipse ===
+.project
+.classpath
+.settings/
+
+# === Build directories ===
+bin/
+build/
+target/
+
+# === Compiled classes ===
+*.class
+
+# === Logs ===
+*.log
+
+# === Temp files ===
+*.tmp
+*.swp
+
+# === OS files ===
+.DS_Store
+Thumbs.db

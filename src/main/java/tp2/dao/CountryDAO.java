@@ -59,7 +59,7 @@ public class CountryDAO {
 	        stmt.setString(1, country);
 	        int rowsAffected = stmt.executeUpdate();
 	        // INSERT → retourne 1 
-	        
+
 	        if (rowsAffected > 0) {
 	            // Récupérer l'ID auto-généré
 	            try (ResultSet generatedKeys = stmt.getGeneratedKeys()) {
